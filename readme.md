@@ -84,10 +84,15 @@ The script detects:
 
 ---
 
-## Example HTML output
+## 📊 Example HTML output
 
-Redacted for privacy
-<img width="955" height="125" alt="Watched" src="https://github.com/user-attachments/assets/7361c8e0-6591-4dbe-bbc0-b8aae649d59f" />
-<img width="1015" height="141" alt="Watching" src="https://github.com/user-attachments/assets/13c4c8a4-0cdb-4338-acdd-54918a7afb61" />
+> *Note: Some data has been modified for privacy reasons.*  
 
+### 📺 Watched & Watching
 
+| Status   | Preview |
+|----------|---------|
+| ✅ Watched  | <img src="https://github.com/user-attachments/assets/7361c8e0-6591-4dbe-bbc0-b8aae649d59f" width="600" height="100" alt="Watched" /> |
+| 👀 Watching | <img src="https://github.com/user-attachments/assets/13c4c8a4-0cdb-4338-acdd-54918a7afb61" width="600" height="100" alt="Watching" /> |
+
+---

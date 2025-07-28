@@ -1,0 +1,5 @@
+# Hide the databases because sensitive info okay
+
+*.db
+*.csv
+*.html

@@ -13,7 +13,7 @@ JELLYFIN_DB = "jellyfin.db"
 LIBRARY_DB = "library.db"
 TMDB_API_KEY = "REDACTED"
 LIMIT_PERCENT = 100
-FILTER_USER_ID = 7  # Do "" if you want list of all users
+FILTER_USER_ID = ""
 
 # === Functies ===
 def fetch_users(jellyfin_path):

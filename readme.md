@@ -79,7 +79,8 @@ The script detects:
 
 ## 🛠 Maybe I will work on this later
 
-- CLI arguments  
+- CLI arguments 
+- tkinter gui perhaps 
 - Better looking html
 
 ---

@@ -83,3 +83,11 @@ The script detects:
 - Better looking html
 
 ---
+
+## Example HTML output
+
+Redacted for privacy
+<img width="955" height="125" alt="Watched" src="https://github.com/user-attachments/assets/7361c8e0-6591-4dbe-bbc0-b8aae649d59f" />
+<img width="1015" height="141" alt="Watching" src="https://github.com/user-attachments/assets/13c4c8a4-0cdb-4338-acdd-54918a7afb61" />
+
+

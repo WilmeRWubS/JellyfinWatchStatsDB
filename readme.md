@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Jellyfin database structure is changed, not up to date with latest versions but who cares.
+
 # 🎬 Jellyfin Watch Stats DB
 
 A Python script that reads what users watched in Jellyfin, using data from `jellyfin.db` and `library.db`.  
